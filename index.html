@@ -6,105 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="/heart-icon.png">
     <title>SOROUSH'S HOMEPAGE</title>
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            background: #000000;
-            color: #00ff00;
-            font-family: "Courier New", monospace;
-            image-rendering: pixelated;
-        }
-
-        #frame {
-            max-width: 700px;
-            min-height: 100vh;
-            margin: 0 auto;
-            background: #000033;
-            border-left: 4px double #00ff00;
-            border-right: 4px double #00ff00;
-            padding: 16px;
-        }
-
-        h1 {
-            text-align: center;
-            color: #ffff00;
-            background: #aa0000;
-            border: 4px outset #ff5555;
-            padding: 8px;
-            text-transform: uppercase;
-            letter-spacing: 4px;
-        }
-
-        h2 {
-            color: #00ffff;
-            border-bottom: 3px dashed #00ffff;
-        }
-
-        a {
-            color: #ff00ff;
-        }
-
-        a:visited {
-            color: #8800ff;
-        }
-
-        a:hover {
-            background: #ffff00;
-            color: #000000;
-        }
-
-        hr {
-            border: none;
-            border-top: 3px dotted #00ff00;
-        }
-
-        .box {
-            border: 3px ridge #888888;
-            background: #111111;
-            padding: 10px;
-            margin: 16px 0;
-        }
-
-        .blink {
-            animation: blink 0.8s steps(1) infinite;
-        }
-
-        @keyframes blink {
-            50% {
-                opacity: 0;
-            }
-        }
-
-        .counter {
-            text-align: center;
-            font-size: 12px;
-            color: #888888;
-        }
-
-        marquee {
-            color: #ff5555;
-        }
-
-        table {
-            border-collapse: collapse;
-            width: 100%;
-        }
-
-        td,
-        th {
-            border: 2px solid #00ff00;
-            padding: 6px;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div id="frame">
-
         <h1>★ Suzie Jakobi ★</h1>
 
         <marquee>*** Will write my blogs here ***</marquee>
@@ -141,9 +47,11 @@
             if you see this <br>
             you've found the login btn
         </p>
-        <button id="sucker"> CLICK HERE! </button>
+        <!-- <button id="sucker"> CLICK HERE! </button>
         <button id="create"> CREATE DB! </button>
-        <button id="delete"> DELETE DB! </button>
+        <button id="delete"> DELETE DB! </button> -->
+        
+        <div id="gallery-list"></div>
     </div>
 
     <script type="module" src="app.js"></script>
