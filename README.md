@@ -1,0 +1,1 @@
+writing this website ignoring all the f***ing standards

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/heart-icon.png">
+    <title>SOROUSH'S HOMEPAGE</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #000000;
+            color: #00ff00;
+            font-family: "Courier New", monospace;
+            image-rendering: pixelated;
+        }
+
+        #frame {
+            max-width: 700px;
+            min-height: 100vh;
+            margin: 0 auto;
+            background: #000033;
+            border-left: 4px double #00ff00;
+            border-right: 4px double #00ff00;
+            padding: 16px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffff00;
+            background: #aa0000;
+            border: 4px outset #ff5555;
+            padding: 8px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+
+        h2 {
+            color: #00ffff;
+            border-bottom: 3px dashed #00ffff;
+        }
+
+        a {
+            color: #ff00ff;
+        }
+
+        a:visited {
+            color: #8800ff;
+        }
+
+        a:hover {
+            background: #ffff00;
+            color: #000000;
+        }
+
+        hr {
+            border: none;
+            border-top: 3px dotted #00ff00;
+        }
+
+        .box {
+            border: 3px ridge #888888;
+            background: #111111;
+            padding: 10px;
+            margin: 16px 0;
+        }
+
+        .blink {
+            animation: blink 0.8s steps(1) infinite;
+        }
+
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+
+        .counter {
+            text-align: center;
+            font-size: 12px;
+            color: #888888;
+        }
+
+        marquee {
+            color: #ff5555;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        td,
+        th {
+            border: 2px solid #00ff00;
+            padding: 6px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="frame">
+
+        <h1>★ Suzie Jakobi ★</h1>
+
+        <marquee>*** Will write my blogs here ***</marquee>
+
+        <hr>
+
+        <h2>&gt; About me</h2>
+        <div class="box">
+            Hello, Seaman! I am building this website by hand,
+            with notepad, the way nature intended.
+        </div>
+
+        <h2>&gt; My links</h2>
+        <div class="box">
+            <a href="#">My blog posts</a><br>
+            <a href="#">Cool sites i found</a><br>
+            <a href="#">Photos of my cat</a>
+        </div>
+
+        <h2>&gt; News</h2>
+        <table>
+            <tr>
+                <th>Date</th>
+                <th>What</th>
+            </tr>
+            <tr>
+                <td>12.07.2026</td>
+                <td>Website is now ONLINE <span class="blink">!!!</span></td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <p class="counter">
+            You are visitor no. 000042<br>
+            &copy; 2026 · made with 100% pure HTML
+        </p>
+        <button id="sucker"> CLICK HERE! </button>
+
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
