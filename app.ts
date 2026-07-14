@@ -1,10 +1,10 @@
-// ***** ***** ***** ***** ***** *****
-// ***** ***** ***** ***** ***** *****
+// ***** ***** ***** ***** *****
+// ***** ***** ***** ***** *****
 // *****
 // *****    WEB COMPONENTS
 // *****
-// ***** ***** ***** ***** ***** *****
-// ***** ***** ***** ***** ***** *****
+// ***** ***** ***** ***** *****
+// ***** ***** ***** ***** *****
 
 interface FileInfo {
     name: string;
@@ -19,7 +19,6 @@ class FolderItem extends HTMLElement {
 
         this.innerHTML = `
             <div class="ls-row folder-name">
-                <span class="ls-perm">drwxr-xr-x</span>
                 <span class="ls-date">${modified}</span>
                 <span class="ls-name">${name}/</span>
             </div>
@@ -34,8 +33,11 @@ class FolderItem extends HTMLElement {
                 const res = await fetch(`/gallery/${name}`);
                 const files: FileInfo[] = await res.json();
                 imagesDiv.innerHTML = files.map(f =>
-                    `<a href="/gallery-images/${name}/${f.name}" target="_blank" data-size="${f.size}" data-modified="${f.modified}">
-                        <img src="/gallery-images/${name}/${f.name}">
+                    `<a 
+                        href                        = "/gallery-images/${name}/${f.name}" 
+                        target="_blank" data-size   = "${f.size}" 
+                        data-modified               = "${f.modified}">
+                        <img src                    = "/gallery-images/${name}/${f.name}">
                     </a>`
                 ).join("");
                 imagesDiv.style.display = "block";
@@ -49,13 +51,13 @@ class FolderItem extends HTMLElement {
 customElements.define("folder-item", FolderItem);
 
 
-// ***** ***** ***** ***** ***** *****
-// ***** ***** ***** ***** ***** *****
+// ***** ***** ***** ***** *****
+// ***** ***** ***** ***** *****
 // *****
-// *****    Site Logic
+// *****    SITE LOGIC
 // *****
-// ***** ***** ***** ***** ***** *****
-// ***** ***** ***** ***** ***** *****
+// ***** ***** ***** ***** *****
+// ***** ***** ***** ***** *****
 
 interface FolderInfo {
     name: string;
